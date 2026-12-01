@@ -197,7 +197,7 @@ cd war-bloop-v1
  ```bash
 ```
 
-# Star History
+# 🌠 Star History
 
 ![Star History](https://shieldcn.dev/chart/github/stars/Iankulani/war-bloop-v1.svg?theme=violet)
 
